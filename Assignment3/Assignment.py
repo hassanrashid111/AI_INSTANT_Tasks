@@ -1,13 +1,6 @@
 # Step 1: البيانات
-customers = [
-    "Ahmed", "Sara", "Omar", "Mona",
-    "Ali", "Nour", "Youssef", "Hana",
-    "Khaled", "Mariam", "Hassan", "Laila"
-]
-scores = [
-    91, 45, 78, 66, 88, 30,
-    72, 95, 51, 60, 84, 39
-]
+customers = ["Ahmed", "Sara", "Omar", "Mona","Ali", "Nour", "Youssef", "Hana","Khaled", "Mariam", "Hassan", "Laila"]
+scores = [91, 45, 78, 66, 88, 30,72, 95, 51, 60, 84, 39]
 
 # Step 2: تصنيف العملاء
 risk_levels = []
